@@ -64,7 +64,7 @@ services:
 
   api:
     build:
-      context: ..
+      context: .
       dockerfile: docker/Dockerfile.api
     environment:
       - DATABASE_URL=postgresql+asyncpg://postgres:postgres@postgres:5432/nexalens
@@ -90,7 +90,7 @@ services:
 
   ui:
     build:
-      context: ..
+      context: .
       dockerfile: docker/Dockerfile.ui
     environment:
       - API_URL=http://api:8000
